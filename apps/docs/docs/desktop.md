@@ -29,6 +29,17 @@ pip install -e apps/desktop
 
 This installs the `conlyse` package and all dependencies, including `conflict-interface`.
 
+### Windows Smart App Control
+
+If Smart App Control blocks Conlyse's unsigned native extensions, there is currently no
+supported way to run them while keeping Smart App Control enabled. Building from source
+still uses these native extensions, so it is not a Python-only workaround. We do not
+recommend disabling or weakening Windows security protections to run Conlyse.
+
+There are currently no plans for a signed Windows build. The C++ extensions are required
+for real-time playback performance in the desktop app; a Python-only implementation would
+be too slow.
+
 ## What to Download
 
 ### Demo replay file
