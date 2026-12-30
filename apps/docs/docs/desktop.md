@@ -32,12 +32,7 @@ This installs the `conlyse` package and all dependencies, including `conflict-in
 ### Windows Smart App Control
 
 If Smart App Control blocks Conlyse's unsigned native extensions, there is currently no
-supported way to run them while keeping Smart App Control enabled. Building from source
-still uses these native extensions, so it is not a Python-only workaround.
-
-There are currently no plans for a signed Windows build. The C++ extensions are required
-for real-time playback performance in the desktop app; a Python-only implementation would
-be too slow.
+supported way to run them while keeping Smart App Control enabled. There are currently no plans for a signed Windows build. 
 
 ## What to Download
 
